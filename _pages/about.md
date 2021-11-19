@@ -11,6 +11,9 @@ My goal is to push the boundaries of natural language processing research by mea
 
 Currently, I am a postdoctoral researcher at [UKP](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp) in [Technical University of Darmstadt](https://www.tu-darmstadt.de/index.en.jsp), working with [Prof. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/staff_ukp/prof_dr_iryna_gurevych/index.en.jsp). Before that, I got my PhD degree from [Computer Engineering Department](http://www.cs.itu.edu.tr/en/homepage) in Istanbul Technical University, where I was supervised by [Prof. Eşref Adalı](http://adalı.com/?page_id=4221&lang=en) and was an active member of [İTÜ NLP group](https://nlp.itu.edu.tr/). During my PhD studies, I've visited [Institute for Language, Cognition and Computation (ILCC)](http://web.inf.ed.ac.uk/ilcc), where I worked with [Prof. Mark Steedman](http://homepages.inf.ed.ac.uk/steedman/).     
 
+## News
+* October 2021: We have organized the [first multilingual representation workshop](https://sites.google.com/view/mrl-2021/home) at EMNLP 2021. 
+
 ## Recent Work
 * Gözde Gül Şahin. To Augment or Not to Augment? A Comparative Study on Text Augmentation Techniques for Low-Resource NLP. _(Accepted to Computational Linguistics Journal October 2021, in press.)_[[pdf]](https://arxiv.org/abs/2111.09618)
 * Gözde Gül Şahin, Yova Kementchedjhieva, Phillip Rust, Iryna Gurevych. PuzzLing Machines: A Challenge on Learning From Small Data. _In Proceedings of ACL 2020._[[pdf]](https://www.aclweb.org/anthology/2020.acl-main.115.pdf)[[website]](https://ukplab.github.io/PuzzLing-Machines/)
