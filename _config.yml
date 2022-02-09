@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Gözde Gül Sahin"
 title_separator          : "-"
 name                     : &name "Gözde Gül Sahin"
-description              : &description "Postdoctoral Researcher at TU Darmstadt"
+description              : &description "Assistant Professor at Koç University"
 url                      : https://gozdesahin.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "gozdesahin.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Gözde Gül Sahin"
   avatar           : "profile.JPG"
-  bio              : "PostDoc@TU Darmstadt. Developing NLP models and datasets for world's languages"
-  location         : "Darmstadt"
+  bio              : "Asst. Prof. at Koç University. Developing NLP models and datasets for world's languages"
+  location         : "İstanbul"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com.tr/citations?user=KdpjpPkAAAAJ&hl=en&oi=ao"
-  email            : "{surname} at {ukp.informatik.tu-darmstadt.de}"
+  email            : "gosahin at {ku.edu.tr}"
   researchgate     : "https://www.researchgate.net/profile/Goezde_Isgueder"
   uri              :
   bitbucket        :
