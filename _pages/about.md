@@ -17,7 +17,7 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 
 ## Recent Work
 ### **2022**
-* Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _(Under review)_
+* Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
 
 ### **2021**
 * Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering. _(Under review)_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
