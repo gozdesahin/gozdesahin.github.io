@@ -7,9 +7,9 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Gözde Gül Sahin"
+title                    : "Gözde Gül Şahin"
 title_separator          : "-"
-name                     : &name "Gözde Gül Sahin"
+name                     : &name "Gözde Gül Şahin"
 description              : &description "Assistant Professor at Koç University"
 url                      : https://gozdesahin.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
