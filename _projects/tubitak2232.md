@@ -1,10 +1,10 @@
 ---
 layout: archive
 title: ""
-permalink: /tubitak2232
+permalink: /projects/tubitak2232
 author_profile: true
 redirect_from:
-  - /tubitak2232
+  - /projects/tubitak2232
 ---
 
 ## Automatic Learning of Procedural Language from Natural Language Instructions for Intelligent Assistance (Funding Period: 09.2022-09.2025)
