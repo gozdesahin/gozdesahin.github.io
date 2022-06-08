@@ -4,7 +4,7 @@ title: ""
 permalink: /projects/
 author_profile: true
 redirect_from:
-  - /Projects
+  - /projects
 ---
 
 Courses in Koç University
