@@ -88,7 +88,7 @@ author:
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com.tr/citations?user=KdpjpPkAAAAJ&hl=en&oi=ao"
   email            : "gosahin at {ku.edu.tr}"
-  researchgate     : "https://www.researchgate.net/profile/Goezde_Isgueder"
+  researchgate     : #"https://www.researchgate.net/profile/Goezde_Isgueder"
   uri              :
   bitbucket        :
   codepen          :
@@ -96,20 +96,20 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "gozdesahin"
+  github           : #"gozdesahin"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "https://orcid.org/0000-0002-0332-1657"
+  orcid            : #"https://orcid.org/0000-0002-0332-1657"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "GzdeGlSahin1"
+  twitter          : "gozde_gul_sahin"
   vine             :
   weibo            :
   xing             :
