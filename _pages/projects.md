@@ -7,7 +7,7 @@ redirect_from:
   - /projects
 ---
 
-## Automatic Learning of Procedural Language from Natural Language Instructions for Intelligent Assistance (Funding Period: 2022-2025)
+## Automatic Learning of Procedural Language from Natural Language Instructions for Intelligent Assistance (Funding Period: 09.2022-09.2025)
 
 
 ### Motivation
