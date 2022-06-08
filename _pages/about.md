@@ -11,6 +11,8 @@ My goal is to push the boundaries of natural language processing research by mea
 
 Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Computer Science and Engineering Department, where I am also affiliated with [KUIS AI](https://ai.ku.edu.tr/). Previously, I was a postdoctoral researcher at [UKP](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp) in [Technical University of Darmstadt](https://www.tu-darmstadt.de/index.en.jsp), working with [Prof. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/staff_ukp/prof_dr_iryna_gurevych/index.en.jsp). Before that, I got my PhD degree from [Computer Engineering Department](http://www.cs.itu.edu.tr/en/homepage) in Istanbul Technical University, where I was supervised by [Prof. Eşref Adalı](http://adalı.com/?page_id=4221&lang=en) and was a member of [İTÜ NLP group](https://nlp.itu.edu.tr/). During my PhD studies, I've visited [Institute for Language, Cognition and Computation (ILCC)](http://web.inf.ed.ac.uk/ilcc), where I've worked with [Prof. Mark Steedman](http://homepages.inf.ed.ac.uk/steedman/).     
 
+---
+
 ## News
 * **June 2022**: I will serve as an Area Chair for the "Low-resourced and less studied languages" track in [COLING 2022](https://coling2022.org/).
 * **June 2022**: I am excited to welcome pre-doctoral students/interns within the scope of [Fatima Fellowship](https://www.fatimafellowship.com/) and [Koç University Summer Research Program (KUSRP)](https://vprd.ku.edu.tr/en/kusrp/)!!
@@ -18,7 +20,7 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 * **March 2022**: I have received a very special 3-year fellowship from The Scientific and Technological Research Council of Turkey: "[Tübitak 2232 B-International Fellowship for Outstanding Researchers](https://www.tubitak.gov.tr/sites/default/files/4000/2232b-en.pdf)"! I will be hiring 2 Masters, 2 PhD students and one postdoctoral researcher within the scope of the project entitled: "Automatic Learning of Procedural Language from Natural Language Instructions for Intelligent Assistance". See [this page](https://gozdesahin.github.io/projects/) for more details.    
 * **February 2022**: I have joined [Koç University](https://www.ku.edu.tr/en/) Computer Science and Engineering Department as an Asst. Prof, where I will be collaborating closely with [KUIS AI](https://ai.ku.edu.tr/).
 * **October 2021**: We have organized the [first multilingual representation workshop](https://sites.google.com/view/mrl-2021/home) at EMNLP 2021 with [Duygu Ataman](https://sites.google.com/view/mrl-2021/home), [Alexandra Birch](https://homepages.inf.ed.ac.uk/abmayne/), Alexis Conneau, [Orhan Firat](https://research.google/people/105696/) and [Sebastian Ruder](https://ruder.io/). The second edition will be co-located at EMNLP 2022, stay tuned!
-
+---
 ## Recent Work
 ### **2022**
 * Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
@@ -53,5 +55,14 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 [[pdf]](/files/phd_thesis.pdf)
 
 For older publications, check my [google scholar page](https://scholar.google.com.tr/citations?hl=tr&user=KdpjpPkAAAAJ&view_op=list_works&sortby=pubdate)
+
+---
+## Students/Mentees
+#### Bachelor Students 
+* Max Eichler - now PhD student at UKP/TU Darmstadt
+* Marvin Kaster - now Masters student at UKP/TU Darmstadt
+
+#### Predoctoral Research Interns
+* Haritz Puerto - now PhD student at UKP/TU Darmstadt
 
 
