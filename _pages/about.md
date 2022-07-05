@@ -20,7 +20,10 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 * **March 2022**: I have received a very special 3-year fellowship from The Scientific and Technological Research Council of Turkey: "[Tübitak 2232 B-International Fellowship for Outstanding Researchers](https://www.tubitak.gov.tr/sites/default/files/4000/2232b-en.pdf)"! I will be hiring 2 Masters, 2 PhD students and one postdoctoral researcher within the scope of the project entitled: "Automatic Learning of Procedural Language from Natural Language Instructions for Intelligent Assistance". See [this page](https://gozdesahin.github.io/projects/) for more details.    
 * **February 2022**: I have joined [Koç University](https://www.ku.edu.tr/en/) Computer Science and Engineering Department as an Asst. Prof, where I will be collaborating closely with [KUIS AI](https://ai.ku.edu.tr/).
 * **October 2021**: We have organized the [first multilingual representation workshop](https://sites.google.com/view/mrl-2021/home) at EMNLP 2021 with [Duygu Ataman](https://sites.google.com/view/mrl-2021/home), [Alexandra Birch](https://homepages.inf.ed.ac.uk/abmayne/), Alexis Conneau, [Orhan Firat](https://research.google/people/105696/) and [Sebastian Ruder](https://ruder.io/). The second edition will be co-located at EMNLP 2022, stay tuned!
+
+
 ---
+
 ## Recent Work
 ### **2022**
 * Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
