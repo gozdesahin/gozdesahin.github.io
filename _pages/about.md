@@ -30,7 +30,7 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 
 ### **2021**
 * Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering. _(Under review)_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
-* Iryna Gurevych, Michael Kohler, **Gözde Gül Şahin**. On the rate of convergence of a classifier based on a Transformer encoder. _(Under review)_[[pdf]](https://arxiv.org/pdf/2111.14574.pdf)
+* Iryna Gurevych, Michael Kohler, **Gözde Gül Şahin**. On the rate of convergence of a classifier based on a Transformer encoder. _(Accepted to IEEE Trans. Inf. Theory)_[[pdf]](https://arxiv.org/pdf/2111.14574.pdf)
 * **Gözde Gül Şahin**. To Augment or Not to Augment? A Comparative Study on Text Augmentation Techniques for Low-Resource NLP. _(Accepted to Computational Linguistics Journal October 2021, in press.)_[[pdf]](https://arxiv.org/abs/2111.09618)
 
 ### **2020**
