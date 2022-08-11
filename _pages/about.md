@@ -14,6 +14,7 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 ---
 
 ## News
+* **July 2022**: I gave a lecture entitled "Towards Fair NLP Models: An Overview of Recent Bias Detection and Mitigation Strategies" at [Text Mining and Natural Language Processing for Computational Social Sciences Summer School](https://socialcomquant.ku.edu.tr/summer-school-2022/). All materials can be found [here](https://github.com/socialcomquant/summer-school-2022).
 * **June 2022**: I will serve as an Area Chair for the "Low-resourced and less studied languages" track in [COLING 2022](https://coling2022.org/).
 * **June 2022**: I am excited to welcome pre-doctoral students/interns within the scope of [Fatima Fellowship](https://www.fatimafellowship.com/) and [Koç University Summer Research Program (KUSRP)](https://vprd.ku.edu.tr/en/kusrp/)!!
 * **April 2022**: My application to the "[Tübitak 2236-Co-Funded Brain Circulation Scheme2 (CoCirculation2)](https://tubitak.gov.tr/en/scholarship/postdoctoral/international-programmes/content-2236-co-funded-brain-circulation-scheme2-cocirculation2)" fellowship has also been approved! (Due to receiving 2232b fellowship, I had to reject it.)
