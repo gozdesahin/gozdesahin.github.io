@@ -15,6 +15,7 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 
 ## News
 * **July 2022**: I gave a lecture entitled "Towards Fair NLP Models: An Overview of Recent Bias Detection and Mitigation Strategies" at [Text Mining and Natural Language Processing for Computational Social Sciences Summer School](https://socialcomquant.ku.edu.tr/summer-school-2022/). All materials can be found [here](https://github.com/socialcomquant/summer-school-2022).
+* **July 2022**: Our article "On the rate of convergence of a classifier based on a Transformer encoder" is accepted to IEEE Transactions on Information Theory!
 * **June 2022**: I will serve as an Area Chair for the "Low-resourced and less studied languages" track in [COLING 2022](https://coling2022.org/).
 * **June 2022**: I am excited to welcome pre-doctoral students/interns within the scope of [Fatima Fellowship](https://www.fatimafellowship.com/) and [Koç University Summer Research Program (KUSRP)](https://vprd.ku.edu.tr/en/kusrp/)!!
 * **April 2022**: My application to the "[Tübitak 2236-Co-Funded Brain Circulation Scheme2 (CoCirculation2)](https://tubitak.gov.tr/en/scholarship/postdoctoral/international-programmes/content-2236-co-funded-brain-circulation-scheme2-cocirculation2)" fellowship has also been approved! (Due to receiving 2232b fellowship, I had to reject it.)
@@ -28,11 +29,11 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 ## Recent Work
 ### **2022**
 * Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
+* **Gözde Gül Şahin**. To Augment or Not to Augment? A Comparative Study on Text Augmentation Techniques for Low-Resource NLP. _(Computational Linguistics Journal, Vol 48, March 2022)_[[pdf]](https://direct.mit.edu/coli/article/48/1/5/108844/To-Augment-or-Not-to-Augment-A-Comparative-Study)
+* Iryna Gurevych, Michael Kohler, **Gözde Gül Şahin**. On the rate of convergence of a classifier based on a Transformer encoder. _(IEEE Transactions on Information Theory, 2022, doi: 10.1109/TIT.2022.3191747)_[[pdf]](https://arxiv.org/pdf/2111.14574.pdf)
 
 ### **2021**
 * Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering. _(Under review)_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
-* Iryna Gurevych, Michael Kohler, **Gözde Gül Şahin**. On the rate of convergence of a classifier based on a Transformer encoder. _(Accepted to IEEE Trans. Inf. Theory)_[[pdf]](https://arxiv.org/pdf/2111.14574.pdf)
-* **Gözde Gül Şahin**. To Augment or Not to Augment? A Comparative Study on Text Augmentation Techniques for Low-Resource NLP. _(Accepted to Computational Linguistics Journal October 2021, in press.)_[[pdf]](https://arxiv.org/abs/2111.09618)
 
 ### **2020**
 * **Gözde Gül Şahin**, Yova Kementchedjhieva, Phillip Rust, Iryna Gurevych. PuzzLing Machines: A Challenge on Learning From Small Data. _In Proceedings of ACL 2020._[[pdf]](https://www.aclweb.org/anthology/2020.acl-main.115.pdf)[[website]](https://ukplab.github.io/PuzzLing-Machines/)
