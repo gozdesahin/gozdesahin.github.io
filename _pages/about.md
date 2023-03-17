@@ -14,6 +14,11 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 ---
 
 ## News
+### **2023**
+* **March 2023**: Giving a talk entitled "Living in the world of large language models: Successes and Failures" as part of [KOLT Webinar](https://kolt.ku.edu.tr/events/webinar-for-ku-faculty-members/)
+* **February 2023**: Two papers accepted to [EACL 2023](https://2023.eacl.org/program/accepted/)!  
+
+### **2022**
 * **July 2022**: I gave a lecture entitled "Towards Fair NLP Models: An Overview of Recent Bias Detection and Mitigation Strategies" at [Text Mining and Natural Language Processing for Computational Social Sciences Summer School](https://socialcomquant.ku.edu.tr/summer-school-2022/). All materials can be found [here](https://github.com/socialcomquant/summer-school-2022).
 * **July 2022**: Our article "On the rate of convergence of a classifier based on a Transformer encoder" is accepted to IEEE Transactions on Information Theory!
 * **June 2022**: I will serve as an Area Chair for the "Low-resourced and less studied languages" track in [COLING 2022](https://coling2022.org/).
@@ -27,6 +32,11 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 ---
 
 ## Recent Work
+
+### **2023**
+* Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering._In Proceedings of EACL 2023_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
+* Jan-Christoph Klie, Ji-Ung Lee, Kevin Stowe, **Gözde Gül Şahin**, Nafise Sadat Moosavi, Luke Bates, Dominic Petrak, Richard Eckart de Castilho and Iryna Gurevych. Lessons Learned from a Citizen Science Project for Natural Language Processing._In Proceedings of EACL 2023_ (pdf coming soon)
+
 ### **2022**
 * Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
 * **Gözde Gül Şahin**. To Augment or Not to Augment? A Comparative Study on Text Augmentation Techniques for Low-Resource NLP. _(Computational Linguistics Journal, Vol 48, March 2022)_[[pdf]](https://direct.mit.edu/coli/article/48/1/5/108844/To-Augment-or-Not-to-Augment-A-Comparative-Study)
