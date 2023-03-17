@@ -34,8 +34,8 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 ## Recent Work
 
 ### **2023**
-* Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering._In Proceedings of EACL 2023_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
-* Jan-Christoph Klie, Ji-Ung Lee, Kevin Stowe, **Gözde Gül Şahin**, Nafise Sadat Moosavi, Luke Bates, Dominic Petrak, Richard Eckart de Castilho and Iryna Gurevych. Lessons Learned from a Citizen Science Project for Natural Language Processing._In Proceedings of EACL 2023_ (pdf coming soon)
+* Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering. _In Proceedings of EACL 2023_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
+* Jan-Christoph Klie, Ji-Ung Lee, Kevin Stowe, **Gözde Gül Şahin**, Nafise Sadat Moosavi, Luke Bates, Dominic Petrak, Richard Eckart de Castilho and Iryna Gurevych. Lessons Learned from a Citizen Science Project for Natural Language Processing. _In Proceedings of EACL 2023_ (pdf coming soon)
 
 ### **2022**
 * Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
