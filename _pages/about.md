@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-My goal is to push the boundaries of natural language processing research by means of building machine learning models and open access tools/datasets for world's languages. In particular, my research interests include semantics, morphology, low-resource languages and interpretability. 
+My goal is to push the boundaries of natural language processing research by means of building machine learning models and open access tools/datasets for world's languages. In particular, my research interests include (but not limited to) semantics, procedural language; and abstraction and reasoning capabilities of large language models. 
 
 Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Computer Science and Engineering Department, where I am also affiliated with [KUIS AI](https://ai.ku.edu.tr/). Previously, I was a postdoctoral researcher at [UKP](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp) in [Technical University of Darmstadt](https://www.tu-darmstadt.de/index.en.jsp), working with [Prof. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/staff_ukp/prof_dr_iryna_gurevych/index.en.jsp). Before that, I got my PhD degree from [Computer Engineering Department](http://www.cs.itu.edu.tr/en/homepage) in Istanbul Technical University, where I was supervised by [Prof. Eşref Adalı](http://adalı.com/?page_id=4221&lang=en) and was a member of [İTÜ NLP group](https://nlp.itu.edu.tr/). During my PhD studies, I've visited [Institute for Language, Cognition and Computation (ILCC)](http://web.inf.ed.ac.uk/ilcc), where I've worked with [Prof. Mark Steedman](http://homepages.inf.ed.ac.uk/steedman/).     
 
@@ -35,7 +35,7 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 
 ### **2023**
 * Haritz Puerto, **Gözde Gül Şahin**, Iryna Gurevych. MetaQA: Combining Expert Agents for Multi-Skill Question Answering. _In Proceedings of EACL 2023_[[pdf]](https://arxiv.org/abs/2112.01922.pdf)
-* Jan-Christoph Klie, Ji-Ung Lee, Kevin Stowe, **Gözde Gül Şahin**, Nafise Sadat Moosavi, Luke Bates, Dominic Petrak, Richard Eckart de Castilho and Iryna Gurevych. Lessons Learned from a Citizen Science Project for Natural Language Processing. _In Proceedings of EACL 2023_ (pdf coming soon)
+* Jan-Christoph Klie, Ji-Ung Lee, Kevin Stowe, **Gözde Gül Şahin**, Nafise Sadat Moosavi, Luke Bates, Dominic Petrak, Richard Eckart de Castilho and Iryna Gurevych. Lessons Learned from a Citizen Science Project for Natural Language Processing. _In Proceedings of EACL 2023_[[pdf]](https://arxiv.org/abs/2304.12836.pdf)
 
 ### **2022**
 * Tim Baumgärtner, Kexin Wang, Rachneet Sachdeva, Max Eichler, Gregor Geigle, Clifton Poth, Hannah Sterz, Haritz Puerto, Leonardo F. R. Ribeiro, Jonas Pfeiffer, Nils Reimers, **Gözde Gül Şahin**, Iryna Gurevych. UKP-SQUARE: An Online Platform for Question Answering Research. _In Proceedings of ACL 2022, Demo Track._[[pdf]](https://arxiv.org/abs/2203.13693)
