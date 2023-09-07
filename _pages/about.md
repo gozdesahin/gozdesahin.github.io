@@ -15,6 +15,9 @@ Currently, I am an Asst. Prof at [Koç University](https://www.ku.edu.tr/en/) Co
 
 ## News
 ### **2023**
+* **September 2023**: Website for GGLab is live [here](https://gglab-ku.github.io/)
+* **September 2023**: Two papers accepted to [IJCNLP-AACL 2023](http://www.ijcnlp-aacl2023.org/)!
+* **July 2023**: [Metric-based learning](https://arxiv.org/abs/2307.14632) paper accepted to [INLG23](https://inlg2023.github.io/)!
 * **March 2023**: Giving a talk entitled "Living in the world of large language models: Successes and Failures" as part of [KOLT Webinar](https://kolt.ku.edu.tr/events/webinar-for-ku-faculty-members/)
 * **February 2023**: Two papers accepted to [EACL 2023](https://2023.eacl.org/program/accepted/)!  
 
